@@ -1,0 +1,14 @@
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.Core\bin\Debug\net9.0\EmployeeManagement.Core.deps.json
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.Core\bin\Debug\net9.0\EmployeeManagement.Core.runtimeconfig.json
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.Core\bin\Debug\net9.0\EmployeeManagement.Core.dll
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.Core\bin\Debug\net9.0\EmployeeManagement.Core.pdb
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.Core\obj\Debug\net9.0\EmployeeManagement.Core.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.Core\obj\Debug\net9.0\EmployeeManagement.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.Core\obj\Debug\net9.0\EmployeeManagement.Core.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.Core\obj\Debug\net9.0\EmployeeManagement.Core.AssemblyInfo.cs
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.Core\obj\Debug\net9.0\EmployeeManagement.Core.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.Core\obj\Debug\net9.0\EmployeeManagement.Core.dll
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.Core\obj\Debug\net9.0\refint\EmployeeManagement.Core.dll
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.Core\obj\Debug\net9.0\EmployeeManagement.Core.pdb
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.Core\obj\Debug\net9.0\EmployeeManagement.Core.genruntimeconfig.cache
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.Core\obj\Debug\net9.0\ref\EmployeeManagement.Core.dll

@@ -1,0 +1,308 @@
+﻿@using System.Linq
+@model IEnumerable<EmployeeManagement.Core.Models.EmployeeMaster>
+
+@{
+    ViewData["Title"] = "Employees";
+}
+
+<h2 class="mb-4 text-primary fw-bold">Employee List</h2>
+
+
+<a class="btn btn-primary mb-3 shadow-sm" data-bs-toggle="modal" data-bs-target="#employeeModal">
+    <i class="bi bi-plus-circle"></i> Add New Employee
+</a>
+
+<div id="loader"
+     style="
+        position:fixed;
+        top:0;
+        left:0;
+        width:100%;
+        height:100%;
+        background:rgba(255,255,255,0.8);
+        z-index:9999;
+        display:none;
+        justify-content:center;
+        align-items:center;
+     ">
+
+    <div class="d-flex align-items-center" style="font-size:22px; gap:15px;">
+        <strong>Loading...</strong>
+        <div class="spinner-border text-primary" role="status"></div>
+    </div>
+
+</div>
+
+
+
+<!-- Employee Add / Edit Modal -->
+<div class="modal fade" id="employeeModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+
+            <div class="modal-header bg-primary text-white">
+                <h5 class="modal-title" id="modalTitle">Add Employee</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+
+            <form id="employeeForm">
+                <div class="modal-body row g-3">
+
+                    <input type="hidden" id="Row_Id" name="Row_Id" />
+
+                    <div class="col-md-6">
+                        <label class="form-label">Employee Code</label>
+                        <input type="text" class="form-control" name="EmployeeCode" id="EmployeeCode" required />
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label">First Name</label>
+                        <input type="text" class="form-control" name="FirstName" id="FirstName" required />
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label">Last Name</label>
+                        <input type="text" class="form-control" name="LastName" id="LastName" />
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label">Email</label>
+                        <input type="email" class="form-control" name="EmailAddress" id="EmailAddress" required />
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label">Mobile</label>
+                        <input type="text" class="form-control" name="MobileNumber" id="MobileNumber" required />
+                    </div>
+
+                    <div class="col-md-4">
+                        <label class="form-label">Country</label>
+                        <select class="form-select" name="CountryId" id="CountryId"></select>
+                    </div>
+
+                    <div class="col-md-4">
+                        <label class="form-label">State</label>
+                        <select class="form-select" name="StateId" id="StateId"></select>
+                    </div>
+
+                    <div class="col-md-4">
+                        <label class="form-label">City</label>
+                        <select class="form-select" name="CityId" id="CityId"></select>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label">Date of Birth</label>
+                        <input type="text" class="form-control datepicker" name="DateOfBirth" id="DateOfBirth"
+                               placeholder="Select Date of Birth" autocomplete="off" />
+                    </div>
+
+                    <div class="col-md-6 mt-3">
+                        <label class="form-label">Date of Joinee</label>
+                        <input type="text" class="form-control datepicker" name="DateOfJoinee" id="DateOfJoinee"
+                               placeholder="Select Date of Joinee" autocomplete="off" />
+                    </div>
+
+
+                    <div class="col-md-6">
+                        <label class="form-label">Pan Number</label>
+                        <input type="text" class="form-control" name="PanNumber" id="PanNumber" />
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label">Passport Number</label>
+                        <input type="text" class="form-control" name="PassportNumber" id="PassportNumber" />
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label">Gender</label>
+                        <select class="form-select" name="Gender" id="Gender">
+                            <option value="1">Male</option>
+                            <option value="2">Female</option>
+                            <option value="3">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label">Is Active</label>
+                        <select class="form-select" name="IsActive" id="IsActive">
+                            <option value="true">Active</option>
+                            <option value="false">Inactive</option>
+                        </select>
+                    </div>
+
+                    <div class="col-md-12">
+                        <label class="form-label">Profile Image</label>
+                        <input type="file" class="form-control" name="ProfileImageFile" id="ProfileImageFile" accept="image/*" />
+                    </div>
+
+                   @*  <div class="col-md-12">
+                        <label class="form-label">Profile Image</label>
+                        <input type="file" class="form-control" name="ProfileImageFile" id="ProfileImageFile" accept="image/*" />
+                        <img id="imagePreview" src="" alt="Profile Image" style="margin-top:10px; max-width:150px; display:none;" />
+                    </div> *@
+
+
+                </div>
+
+                <div class="modal-footer">
+                    <button type="submit" id="btnSave" class="btn btn-success">Save</button>
+                    <button type="button" id="btnClose" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                </div>
+
+            </form>
+
+        </div>
+    </div>
+</div>
+
+
+@if (!Model.Any())
+{
+    <div class="alert alert-info">
+        @ViewBag.Message
+    </div>
+}
+else
+{
+    <!-- Toast Container -->
+    <div class="toast-container position-fixed top-0 end-0 p-3" style="z-index: 9999;">
+        <div id="toastMsg" class="toast text-white" role="alert" aria-live="assertive" aria-atomic="true">
+            <div class="toast-header">
+                <strong class="me-auto" id="toastTitle">Message</strong>
+                <button type="button" class="btn-close" data-bs-dismiss="toast"></button>
+            </div>
+            <div class="toast-body" id="toastBody"></div>
+        </div>
+    </div>
+
+    <table class="table table-hover table-bordered align-middle shadow-sm" id="employeeTable">
+        <thead class="bg-dark text-white">
+            <tr>
+             @*    <th>Employee Code</th>
+                <th>First Name</th>
+                <th>Last Name</th> *@
+                <th>Email</th>
+                <th>Country</th>
+                <th>State</th>
+                <th>City</th>
+                <th>Pan Number</th>
+                <th>Passport Number</th>
+                <th>Gender</th>
+                <th>IsActive</th>
+                <th>Profile Image</th>
+                <th style="width:150px;">Actions</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            @foreach (var emp in Model)
+            {
+                <tr>
+                    <td>@emp.EmailAddress</td>
+                    <td>@(emp.Country?.CountryName ?? "-")</td>
+                    <td>@(emp.State?.StateName ?? "-")</td>
+                    <td>@(emp.City?.CityName ?? "-")</td>
+
+
+                    <td>@emp.PanNumber</td>
+                    <td>@emp.PassportNumber</td>
+
+                    <td>
+                        @(emp.Gender == 1 ? "Male" :
+                                        emp.Gender == 2 ? "Female" : "Other")
+            </td>
+
+                    <td>
+                        <span class="badge @(emp.IsActive ? "bg-success" : "bg-danger")">
+                            @(emp.IsActive ? "Active" : "Inactive")
+                        </span>
+                    </td>
+@* 
+                    <td>@emp.DateOfBirth.ToString("yyyy-MM-dd")</td>
+                    <td>@emp.DateOfJoinee?.ToString("yyyy-MM-dd") ?? "-"</td> *@
+                    @* <td>@emp.ProfileImage</td> *@
+                    <td>
+                @if (!string.IsNullOrEmpty(emp.ProfileImage))
+                        {
+                            @* <img src="~/uploads/employee/@emp.ProfileImage" width="50" /> *@
+                            <img src="@Url.Content("~/Uploads/Employee/" + emp.ProfileImage)" width="50" />
+
+                        }
+                        else
+                        {
+                            <span>No Image</span>
+                        }
+                    </td>
+                    <td class="text-center">
+
+                       @*  <!-- EDIT -->
+                        <button class="btn btn-sm btn-warning edit-btn"
+                                data-id="@emp.Row_Id">
+                            Edit
+                        </button> *@
+
+                       @*  <a class="btn btn-sm btn-warning rounded-pill px-3 me-2"
+                           asp-action="Edit" asp-route-id="@emp.Row_Id"
+                           data-bs-toggle="tooltip" title="Edit Employee">Edit
+                            <i class="bi bi-pencil-square"></i>
+                        </a> *@
+
+                        <button class="btn btn-sm btn-warning edit-btn"
+                                data-id="@emp.Row_Id">
+                            Edit <i class="bi bi-pencil-square"></i>
+                        </button>
+
+
+                        <!-- DELETE -->
+                        @* <button type="button"
+                                class="btn btn-sm btn-danger rounded-pill px-3 delete-btn"
+                                data-id="@emp.Row_Id"
+                                data-bs-toggle="tooltip" title="Delete Employee">Delete
+                            <i class="bi bi-trash"></i>
+                        </button> *@
+
+                        <button type="button"
+                                class="btn btn-sm btn-danger rounded-pill px-3 delete-btn"
+                                data-id="@emp.Row_Id"
+                                data-bs-toggle="tooltip"
+                                title="Delete Employee">
+                            Delete <i class="bi bi-trash"></i>
+                        </button>
+
+
+                    </td>
+                </tr>
+                }
+        </tbody>
+    </table>
+}
+@section Scripts {
+    <script src="~/js/EmpDropdown.js"></script>
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-datepicker/1.9.0/css/bootstrap-datepicker.min.css" />
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-datepicker/1.9.0/js/bootstrap-datepicker.min.js"></script>
+    <!-- DataTables CSS -->
+    <link rel="stylesheet"
+          href="https://cdn.datatables.net/1.13.6/css/jquery.dataTables.min.css" />
+
+    <link rel="stylesheet"
+          href="https://cdn.datatables.net/responsive/2.5.0/css/responsive.dataTables.min.css" />
+
+    <!-- DataTables JS -->
+    <script src="https://cdn.datatables.net/1.13.6/js/jquery.dataTables.min.js"></script>
+    <script src="https://cdn.datatables.net/responsive/2.5.0/js/dataTables.responsive.min.js"></script>
+
+    <!-- OPTIONAL: Export Buttons -->
+    <link rel="stylesheet"
+          href="https://cdn.datatables.net/buttons/2.4.1/css/buttons.dataTables.min.css" />
+    <script src="https://cdn.datatables.net/buttons/2.4.1/js/dataTables.buttons.min.js"></script>
+    <script src="https://cdn.datatables.net/buttons/2.4.1/js/buttons.html5.min.js"></script>
+    <script src="https://cdn.datatables.net/buttons/2.4.1/js/buttons.print.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdfmake/0.2.7/pdfmake.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdfmake/0.2.7/vfs_fonts.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <link href="/css/Style.css" rel="stylesheet"/>
+
+}

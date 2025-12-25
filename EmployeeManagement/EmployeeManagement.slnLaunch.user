@@ -1,0 +1,19 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "EmployeeManagement.Core\\EmployeeManagement.Core.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "EmployeeManagement.Data\\EmployeeManagement.Data.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "EmployeeManagement.UI\\EmployeeManagement.UI.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

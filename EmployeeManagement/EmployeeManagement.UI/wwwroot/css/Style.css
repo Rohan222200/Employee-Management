@@ -1,0 +1,167 @@
+﻿/* --------------------------------------------------
+   GLOBAL PAGE UI (Responsive)
+-------------------------------------------------- */
+body {
+    background: #f6f7fb;
+    font-family: "Segoe UI", sans-serif;
+}
+
+.container-fluid,
+.container {
+    padding: 15px;
+}
+
+.section-title {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+/* --------------------------------------------------
+   TABLE UI (Modern + Responsive)
+-------------------------------------------------- */
+.table-responsive {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+    table thead {
+        background: #007bff;
+        color: #fff;
+    }
+
+        table thead th {
+            padding: 12px 10px;
+            font-size: 14px;
+            white-space: nowrap;
+        }
+
+    table tbody tr {
+        background: #fff;
+        transition: 0.3s;
+    }
+
+        table tbody tr:hover {
+            background: #eef5ff;
+        }
+
+    table tbody td {
+        padding: 10px;
+        font-size: 14px;
+        color: #333;
+        vertical-align: middle;
+    }
+
+/* Responsive table for small screens */
+@media (max-width: 575px) {
+    table thead {
+        display: none;
+    }
+
+    table tbody td {
+        display: block;
+        width: 100%;
+        text-align: left;
+        padding: 12px;
+    }
+
+    table tbody tr {
+        margin-bottom: 10px;
+        display: block;
+        border: 1px solid #e2e2e2;
+        border-radius: 10px;
+        padding: 10px;
+    }
+
+    table tbody td:before {
+        content: attr(data-label);
+        font-weight: bold;
+        display: block;
+        margin-bottom: 4px;
+        color: #007bff;
+    }
+}
+
+/* --------------------------------------------------
+   BUTTONS
+-------------------------------------------------- */
+.btn-custom {
+    padding: 6px 14px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.btn-primary {
+    background-color: #007bff;
+    border-color: #007bff;
+}
+
+    .btn-primary:hover {
+        background-color: #0069d9;
+    }
+
+/* --------------------------------------------------
+   MODAL UI
+-------------------------------------------------- */
+.modal-content {
+    border-radius: 10px;
+    padding: 0;
+    overflow: hidden;
+}
+
+.modal-header {
+    background: #007bff;
+    color: #fff;
+    padding: 15px;
+}
+
+.modal-title {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.modal-body {
+    padding: 18px;
+    background: #fff;
+}
+
+.modal-footer {
+    padding: 15px;
+    background: #f1f5fa;
+}
+
+/* --------------------------------------------------
+   FORM ELEMENTS
+-------------------------------------------------- */
+.form-group label {
+    font-weight: 500;
+}
+
+.form-control {
+    border-radius: 6px;
+}
+
+    .form-control:focus {
+        border-color: #007bff;
+        box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+    }
+
+/* --------------------------------------------------
+   RESPONSIVE UTILITY FIXES
+-------------------------------------------------- */
+@media (max-width: 767px) {
+    .modal-dialog {
+        width: 95% !important;
+        margin: auto !important;
+    }
+
+    .btn-custom {
+        width: 100%;
+        margin-bottom: 6px;
+    }
+}

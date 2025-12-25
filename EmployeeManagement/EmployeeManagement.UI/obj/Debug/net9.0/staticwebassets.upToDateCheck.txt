@@ -1,0 +1,137 @@
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.UI\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css.map
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.UI\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css.map
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.UI\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js.map
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.UI\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.UI\wwwroot\lib\bootstrap\dist\css\bootstrap.css.map
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.UI\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.UI\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.UI\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.UI\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.UI\wwwroot\lib\bootstrap\dist\js\bootstrap.min.js
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.UI\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.UI\wwwroot\lib\jquery-validation\dist\jquery.validate.min.js
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.UI\wwwroot\lib\jquery\LICENSE.txt
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.UI\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css.map
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.UI\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.UI\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js.map
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.UI\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css.map
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.UI\wwwroot\favicon.ico
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.UI\wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.min.js
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.UI\wwwroot\lib\jquery\dist\jquery.slim.js
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.UI\wwwroot\lib\jquery-validation-unobtrusive\LICENSE.txt
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.UI\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.UI\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.UI\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css.map
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.UI\wwwroot\js\EmpDropdown.js
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.UI\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css.map
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.UI\wwwroot\lib\bootstrap\dist\js\bootstrap.js
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.UI\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css.map
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.UI\wwwroot\lib\jquery-validation\LICENSE.md
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.UI\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css.map
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.UI\wwwroot\lib\jquery-validation\dist\jquery.validate.js
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.UI\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css.map
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.UI\wwwroot\lib\bootstrap\dist\js\bootstrap.js.map
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.UI\wwwroot\lib\bootstrap\dist\css\bootstrap.css
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.UI\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.UI\wwwroot\lib\jquery-validation\dist\additional-methods.js
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.UI\wwwroot\css\site.css
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.UI\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.UI\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css.map
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.UI\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.UI\wwwroot\lib\jquery\dist\jquery.slim.min.js
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.UI\wwwroot\lib\bootstrap\dist\js\bootstrap.min.js.map
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.UI\wwwroot\css\Style.css
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.UI\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.UI\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.UI\wwwroot\lib\jquery\dist\jquery.min.js
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.UI\wwwroot\js\site.js
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.UI\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.UI\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.UI\wwwroot\lib\jquery-validation\dist\additional-methods.min.js
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.UI\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.UI\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js.map
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.UI\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css.map
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.UI\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css.map
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.UI\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.UI\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.UI\wwwroot\lib\jquery\dist\jquery.slim.min.map
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.UI\wwwroot\lib\jquery\dist\jquery.js
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.UI\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.UI\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.UI\wwwroot\lib\jquery\dist\jquery.min.map
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.UI\wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.js
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.UI\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css.map
+C:\Users\User\Desktop\Neosoft_Rohan Bochkari_18-11-2025\EmployeeManagement\EmployeeManagement.UI\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css.map
+wwwroot\css\site.css
+wwwroot\css\Style.css
+wwwroot\favicon.ico
+wwwroot\js\EmpDropdown.js
+wwwroot\js\site.js
+wwwroot\lib\bootstrap\dist\css\bootstrap.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.min.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.min.js.map
+wwwroot\lib\bootstrap\LICENSE
+wwwroot\lib\jquery\dist\jquery.js
+wwwroot\lib\jquery\dist\jquery.min.js
+wwwroot\lib\jquery\dist\jquery.min.map
+wwwroot\lib\jquery\dist\jquery.slim.js
+wwwroot\lib\jquery\dist\jquery.slim.min.js
+wwwroot\lib\jquery\dist\jquery.slim.min.map
+wwwroot\lib\jquery\LICENSE.txt
+wwwroot\lib\jquery-validation\dist\additional-methods.js
+wwwroot\lib\jquery-validation\dist\additional-methods.min.js
+wwwroot\lib\jquery-validation\dist\jquery.validate.js
+wwwroot\lib\jquery-validation\dist\jquery.validate.min.js
+wwwroot\lib\jquery-validation\LICENSE.md
+wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.js
+wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.min.js
+wwwroot\lib\jquery-validation-unobtrusive\LICENSE.txt
+wwwroot\Uploads\Employee\288581b6-7bca-4c10-b771-cc24eb1701db.png
+wwwroot\Uploads\Employee\307df318-b597-4ebc-9309-3943efed82d8.png
+wwwroot\Uploads\Employee\4919f437-d14c-44f9-82a3-39b3815d8be7.png
+wwwroot\Uploads\Employee\6f0d1baa-d94f-4563-881b-33712304f8f3.png
+wwwroot\Uploads\Employee\ae25b236-2ad7-40b0-a2b8-148d80ef2f65.png
+wwwroot\Uploads\Employee\c78335c7-90da-4259-8e51-25b2d8eae5f1.png
+wwwroot\Uploads\Employee\ca6ade33-1b5a-4a6d-ae6d-e0071fccb205.png
+wwwroot\Uploads\Employee\eb3d03e4-adaa-4647-a70c-8e04729e3177.png

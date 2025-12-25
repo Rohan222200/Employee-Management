@@ -1,0 +1,321 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\EmployeeManagement.UI.bundle.scp.css",
+      "PackagePath": "staticwebassets\\EmployeeManagement.UI.bundle.scp.css"
+    },
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\Uploads\\Employee\\288581b6-7bca-4c10-b771-cc24eb1701db.png",
+      "PackagePath": "staticwebassets\\Uploads\\Employee\\288581b6-7bca-4c10-b771-cc24eb1701db.png"
+    },
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\Uploads\\Employee\\307df318-b597-4ebc-9309-3943efed82d8.png",
+      "PackagePath": "staticwebassets\\Uploads\\Employee\\307df318-b597-4ebc-9309-3943efed82d8.png"
+    },
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\Uploads\\Employee\\4919f437-d14c-44f9-82a3-39b3815d8be7.png",
+      "PackagePath": "staticwebassets\\Uploads\\Employee\\4919f437-d14c-44f9-82a3-39b3815d8be7.png"
+    },
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\Uploads\\Employee\\6f0d1baa-d94f-4563-881b-33712304f8f3.png",
+      "PackagePath": "staticwebassets\\Uploads\\Employee\\6f0d1baa-d94f-4563-881b-33712304f8f3.png"
+    },
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\Uploads\\Employee\\777b7dc9-3a9a-4860-91f0-1c1805fdb7ae.png",
+      "PackagePath": "staticwebassets\\Uploads\\Employee\\777b7dc9-3a9a-4860-91f0-1c1805fdb7ae.png"
+    },
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\Uploads\\Employee\\ae25b236-2ad7-40b0-a2b8-148d80ef2f65.png",
+      "PackagePath": "staticwebassets\\Uploads\\Employee\\ae25b236-2ad7-40b0-a2b8-148d80ef2f65.png"
+    },
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\Uploads\\Employee\\c78335c7-90da-4259-8e51-25b2d8eae5f1.png",
+      "PackagePath": "staticwebassets\\Uploads\\Employee\\c78335c7-90da-4259-8e51-25b2d8eae5f1.png"
+    },
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\Uploads\\Employee\\ca6ade33-1b5a-4a6d-ae6d-e0071fccb205.png",
+      "PackagePath": "staticwebassets\\Uploads\\Employee\\ca6ade33-1b5a-4a6d-ae6d-e0071fccb205.png"
+    },
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\Uploads\\Employee\\eb3d03e4-adaa-4647-a70c-8e04729e3177.png",
+      "PackagePath": "staticwebassets\\Uploads\\Employee\\eb3d03e4-adaa-4647-a70c-8e04729e3177.png"
+    },
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\css\\Style.css",
+      "PackagePath": "staticwebassets\\css\\Style.css"
+    },
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\js\\EmpDropdown.js",
+      "PackagePath": "staticwebassets\\js\\EmpDropdown.js"
+    },
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\lib\\jquery-validation-unobtrusive\\dist\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\dist\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\lib\\jquery-validation-unobtrusive\\dist\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\dist\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\lib\\jquery\\dist\\jquery.slim.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.slim.js"
+    },
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\lib\\jquery\\dist\\jquery.slim.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.slim.min.js"
+    },
+    {
+      "Id": "D:\\Rohan folder\\EmployeeManagement\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\lib\\jquery\\dist\\jquery.slim.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.slim.min.map"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.EmployeeManagement.UI.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.EmployeeManagement.UI.props",
+      "PackagePath": "build\\EmployeeManagement.UI.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.EmployeeManagement.UI.props",
+      "PackagePath": "buildMultiTargeting\\EmployeeManagement.UI.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.EmployeeManagement.UI.props",
+      "PackagePath": "buildTransitive\\EmployeeManagement.UI.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

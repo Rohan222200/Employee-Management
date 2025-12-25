@@ -1,0 +1,284 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\Neosoft_Rohan Bochkari_18-11-2025\\EmployeeManagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3800E13F-8BE8-4E7D-9D66-9BF706A9FD90}|EmployeeManagement.UI\\EmployeeManagement.UI.csproj|c:\\users\\user\\desktop\\neosoft_rohan bochkari_18-11-2025\\employeemanagement\\employeemanagement.ui\\views\\employee\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3800E13F-8BE8-4E7D-9D66-9BF706A9FD90}|EmployeeManagement.UI\\EmployeeManagement.UI.csproj|solutionrelative:employeemanagement.ui\\views\\employee\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3800E13F-8BE8-4E7D-9D66-9BF706A9FD90}|EmployeeManagement.UI\\EmployeeManagement.UI.csproj|c:\\users\\user\\desktop\\neosoft_rohan bochkari_18-11-2025\\employeemanagement\\employeemanagement.ui\\wwwroot\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{3800E13F-8BE8-4E7D-9D66-9BF706A9FD90}|EmployeeManagement.UI\\EmployeeManagement.UI.csproj|solutionrelative:employeemanagement.ui\\wwwroot\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3800E13F-8BE8-4E7D-9D66-9BF706A9FD90}|EmployeeManagement.UI\\EmployeeManagement.UI.csproj|c:\\users\\user\\desktop\\neosoft_rohan bochkari_18-11-2025\\employeemanagement\\employeemanagement.ui\\wwwroot\\js\\empdropdown.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{3800E13F-8BE8-4E7D-9D66-9BF706A9FD90}|EmployeeManagement.UI\\EmployeeManagement.UI.csproj|solutionrelative:employeemanagement.ui\\wwwroot\\js\\empdropdown.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3800E13F-8BE8-4E7D-9D66-9BF706A9FD90}|EmployeeManagement.UI\\EmployeeManagement.UI.csproj|c:\\users\\user\\desktop\\neosoft_rohan bochkari_18-11-2025\\employeemanagement\\employeemanagement.ui\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3800E13F-8BE8-4E7D-9D66-9BF706A9FD90}|EmployeeManagement.UI\\EmployeeManagement.UI.csproj|solutionrelative:employeemanagement.ui\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42EE5D3C-972F-4264-81C4-8758387EC348}|EmployeeManagement.Core\\EmployeeManagement.Core.csproj|c:\\users\\user\\desktop\\neosoft_rohan bochkari_18-11-2025\\employeemanagement\\employeemanagement.core\\models\\employeemaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42EE5D3C-972F-4264-81C4-8758387EC348}|EmployeeManagement.Core\\EmployeeManagement.Core.csproj|solutionrelative:employeemanagement.core\\models\\employeemaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D82E8FC8-7A7D-48A0-9642-D41BE43EA0F3}|EmployeeManagement.Data\\EmployeeManagement.Data.csproj|c:\\users\\user\\desktop\\neosoft_rohan bochkari_18-11-2025\\employeemanagement\\employeemanagement.data\\repository\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D82E8FC8-7A7D-48A0-9642-D41BE43EA0F3}|EmployeeManagement.Data\\EmployeeManagement.Data.csproj|solutionrelative:employeemanagement.data\\repository\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42EE5D3C-972F-4264-81C4-8758387EC348}|EmployeeManagement.Core\\EmployeeManagement.Core.csproj|c:\\users\\user\\desktop\\neosoft_rohan bochkari_18-11-2025\\employeemanagement\\employeemanagement.core\\interfaces\\iemployeeinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42EE5D3C-972F-4264-81C4-8758387EC348}|EmployeeManagement.Core\\EmployeeManagement.Core.csproj|solutionrelative:employeemanagement.core\\interfaces\\iemployeeinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D82E8FC8-7A7D-48A0-9642-D41BE43EA0F3}|EmployeeManagement.Data\\EmployeeManagement.Data.csproj|c:\\users\\user\\desktop\\neosoft_rohan bochkari_18-11-2025\\employeemanagement\\employeemanagement.data\\dbcontext\\employeedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D82E8FC8-7A7D-48A0-9642-D41BE43EA0F3}|EmployeeManagement.Data\\EmployeeManagement.Data.csproj|solutionrelative:employeemanagement.data\\dbcontext\\employeedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42EE5D3C-972F-4264-81C4-8758387EC348}|EmployeeManagement.Core\\EmployeeManagement.Core.csproj|c:\\users\\user\\desktop\\neosoft_rohan bochkari_18-11-2025\\employeemanagement\\employeemanagement.core\\models\\city.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42EE5D3C-972F-4264-81C4-8758387EC348}|EmployeeManagement.Core\\EmployeeManagement.Core.csproj|solutionrelative:employeemanagement.core\\models\\city.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42EE5D3C-972F-4264-81C4-8758387EC348}|EmployeeManagement.Core\\EmployeeManagement.Core.csproj|c:\\users\\user\\desktop\\neosoft_rohan bochkari_18-11-2025\\employeemanagement\\employeemanagement.core\\models\\state.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42EE5D3C-972F-4264-81C4-8758387EC348}|EmployeeManagement.Core\\EmployeeManagement.Core.csproj|solutionrelative:employeemanagement.core\\models\\state.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3800E13F-8BE8-4E7D-9D66-9BF706A9FD90}|EmployeeManagement.UI\\EmployeeManagement.UI.csproj|c:\\users\\user\\desktop\\neosoft_rohan bochkari_18-11-2025\\employeemanagement\\employeemanagement.ui\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3800E13F-8BE8-4E7D-9D66-9BF706A9FD90}|EmployeeManagement.UI\\EmployeeManagement.UI.csproj|solutionrelative:employeemanagement.ui\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3800E13F-8BE8-4E7D-9D66-9BF706A9FD90}|EmployeeManagement.UI\\EmployeeManagement.UI.csproj|c:\\users\\user\\desktop\\neosoft_rohan bochkari_18-11-2025\\employeemanagement\\employeemanagement.ui\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3800E13F-8BE8-4E7D-9D66-9BF706A9FD90}|EmployeeManagement.UI\\EmployeeManagement.UI.csproj|solutionrelative:employeemanagement.ui\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3800E13F-8BE8-4E7D-9D66-9BF706A9FD90}|EmployeeManagement.UI\\EmployeeManagement.UI.csproj|c:\\users\\user\\desktop\\neosoft_rohan bochkari_18-11-2025\\employeemanagement\\employeemanagement.ui\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3800E13F-8BE8-4E7D-9D66-9BF706A9FD90}|EmployeeManagement.UI\\EmployeeManagement.UI.csproj|solutionrelative:employeemanagement.ui\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3800E13F-8BE8-4E7D-9D66-9BF706A9FD90}|EmployeeManagement.UI\\EmployeeManagement.UI.csproj|c:\\users\\user\\desktop\\neosoft_rohan bochkari_18-11-2025\\employeemanagement\\employeemanagement.ui\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3800E13F-8BE8-4E7D-9D66-9BF706A9FD90}|EmployeeManagement.UI\\EmployeeManagement.UI.csproj|solutionrelative:employeemanagement.ui\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D82E8FC8-7A7D-48A0-9642-D41BE43EA0F3}|EmployeeManagement.Data\\EmployeeManagement.Data.csproj|c:\\users\\user\\desktop\\neosoft_rohan bochkari_18-11-2025\\employeemanagement\\employeemanagement.data\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D82E8FC8-7A7D-48A0-9642-D41BE43EA0F3}|EmployeeManagement.Data\\EmployeeManagement.Data.csproj|solutionrelative:employeemanagement.data\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42EE5D3C-972F-4264-81C4-8758387EC348}|EmployeeManagement.Core\\EmployeeManagement.Core.csproj|c:\\users\\user\\desktop\\neosoft_rohan bochkari_18-11-2025\\employeemanagement\\employeemanagement.core\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42EE5D3C-972F-4264-81C4-8758387EC348}|EmployeeManagement.Core\\EmployeeManagement.Core.csproj|solutionrelative:employeemanagement.core\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Style.css",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Neosoft_Rohan Bochkari_18-11-2025\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\css\\Style.css",
+              "RelativeDocumentMoniker": "EmployeeManagement.UI\\wwwroot\\css\\Style.css",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Neosoft_Rohan Bochkari_18-11-2025\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\css\\Style.css",
+              "RelativeToolTip": "EmployeeManagement.UI\\wwwroot\\css\\Style.css",
+              "ViewState": "AgIAAJQAAAAAAAAAAAAwwKcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-21T13:24:24.197Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Neosoft_Rohan Bochkari_18-11-2025\\EmployeeManagement\\EmployeeManagement.UI\\Views\\Employee\\Index.cshtml",
+              "RelativeDocumentMoniker": "EmployeeManagement.UI\\Views\\Employee\\Index.cshtml",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Neosoft_Rohan Bochkari_18-11-2025\\EmployeeManagement\\EmployeeManagement.UI\\Views\\Employee\\Index.cshtml",
+              "RelativeToolTip": "EmployeeManagement.UI\\Views\\Employee\\Index.cshtml",
+              "ViewState": "AgIAACUBAAAAAAAAAAAqwDEBAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-19T07:16:38.576Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EmpDropdown.js",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Neosoft_Rohan Bochkari_18-11-2025\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\js\\EmpDropdown.js",
+              "RelativeDocumentMoniker": "EmployeeManagement.UI\\wwwroot\\js\\EmpDropdown.js",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Neosoft_Rohan Bochkari_18-11-2025\\EmployeeManagement\\EmployeeManagement.UI\\wwwroot\\js\\EmpDropdown.js",
+              "RelativeToolTip": "EmployeeManagement.UI\\wwwroot\\js\\EmpDropdown.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-11-19T11:47:35.548Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Neosoft_Rohan Bochkari_18-11-2025\\EmployeeManagement\\EmployeeManagement.UI\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "EmployeeManagement.UI\\Controllers\\EmployeeController.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Neosoft_Rohan Bochkari_18-11-2025\\EmployeeManagement\\EmployeeManagement.UI\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "EmployeeManagement.UI\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAAIcAAAAAAAAAAAAiwI0AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T07:13:21.008Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IEmployeeInterface.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Neosoft_Rohan Bochkari_18-11-2025\\EmployeeManagement\\EmployeeManagement.Core\\Interfaces\\IEmployeeInterface.cs",
+              "RelativeDocumentMoniker": "EmployeeManagement.Core\\Interfaces\\IEmployeeInterface.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Neosoft_Rohan Bochkari_18-11-2025\\EmployeeManagement\\EmployeeManagement.Core\\Interfaces\\IEmployeeInterface.cs",
+              "RelativeToolTip": "EmployeeManagement.Core\\Interfaces\\IEmployeeInterface.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAA7wBgAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T07:01:13.073Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EmployeeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Neosoft_Rohan Bochkari_18-11-2025\\EmployeeManagement\\EmployeeManagement.Data\\Repository\\EmployeeRepository.cs",
+              "RelativeDocumentMoniker": "EmployeeManagement.Data\\Repository\\EmployeeRepository.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Neosoft_Rohan Bochkari_18-11-2025\\EmployeeManagement\\EmployeeManagement.Data\\Repository\\EmployeeRepository.cs",
+              "RelativeToolTip": "EmployeeManagement.Data\\Repository\\EmployeeRepository.cs",
+              "ViewState": "AgIAAHYBAAAAAAAAAAAQwIcBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T07:03:57.573Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EmployeeMaster.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Neosoft_Rohan Bochkari_18-11-2025\\EmployeeManagement\\EmployeeManagement.Core\\Models\\EmployeeMaster.cs",
+              "RelativeDocumentMoniker": "EmployeeManagement.Core\\Models\\EmployeeMaster.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Neosoft_Rohan Bochkari_18-11-2025\\EmployeeManagement\\EmployeeManagement.Core\\Models\\EmployeeMaster.cs",
+              "RelativeToolTip": "EmployeeManagement.Core\\Models\\EmployeeMaster.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAmwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T06:59:37.046Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EmployeeDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Neosoft_Rohan Bochkari_18-11-2025\\EmployeeManagement\\EmployeeManagement.Data\\DbContext\\EmployeeDbContext.cs",
+              "RelativeDocumentMoniker": "EmployeeManagement.Data\\DbContext\\EmployeeDbContext.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Neosoft_Rohan Bochkari_18-11-2025\\EmployeeManagement\\EmployeeManagement.Data\\DbContext\\EmployeeDbContext.cs",
+              "RelativeToolTip": "EmployeeManagement.Data\\DbContext\\EmployeeDbContext.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAABwAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T07:03:17.949Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "City.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Neosoft_Rohan Bochkari_18-11-2025\\EmployeeManagement\\EmployeeManagement.Core\\Models\\City.cs",
+              "RelativeDocumentMoniker": "EmployeeManagement.Core\\Models\\City.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Neosoft_Rohan Bochkari_18-11-2025\\EmployeeManagement\\EmployeeManagement.Core\\Models\\City.cs",
+              "RelativeToolTip": "EmployeeManagement.Core\\Models\\City.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAADwvw4AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T06:59:10.865Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "State.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Neosoft_Rohan Bochkari_18-11-2025\\EmployeeManagement\\EmployeeManagement.Core\\Models\\State.cs",
+              "RelativeDocumentMoniker": "EmployeeManagement.Core\\Models\\State.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Neosoft_Rohan Bochkari_18-11-2025\\EmployeeManagement\\EmployeeManagement.Core\\Models\\State.cs",
+              "RelativeToolTip": "EmployeeManagement.Core\\Models\\State.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAADwvxcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T06:58:36.744Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Neosoft_Rohan Bochkari_18-11-2025\\EmployeeManagement\\EmployeeManagement.UI\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "EmployeeManagement.UI\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Neosoft_Rohan Bochkari_18-11-2025\\EmployeeManagement\\EmployeeManagement.UI\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "EmployeeManagement.UI\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-19T13:57:39.337Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Neosoft_Rohan Bochkari_18-11-2025\\EmployeeManagement\\EmployeeManagement.UI\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "EmployeeManagement.UI\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Neosoft_Rohan Bochkari_18-11-2025\\EmployeeManagement\\EmployeeManagement.UI\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "EmployeeManagement.UI\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-19T13:57:33.431Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Neosoft_Rohan Bochkari_18-11-2025\\EmployeeManagement\\EmployeeManagement.UI\\appsettings.json",
+              "RelativeDocumentMoniker": "EmployeeManagement.UI\\appsettings.json",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Neosoft_Rohan Bochkari_18-11-2025\\EmployeeManagement\\EmployeeManagement.UI\\appsettings.json",
+              "RelativeToolTip": "EmployeeManagement.UI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-19T07:11:21.457Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Neosoft_Rohan Bochkari_18-11-2025\\EmployeeManagement\\EmployeeManagement.UI\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "EmployeeManagement.UI\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Neosoft_Rohan Bochkari_18-11-2025\\EmployeeManagement\\EmployeeManagement.UI\\Properties\\launchSettings.json",
+              "RelativeToolTip": "EmployeeManagement.UI\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABIAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-19T07:40:19.199Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Neosoft_Rohan Bochkari_18-11-2025\\EmployeeManagement\\EmployeeManagement.Data\\Class1.cs",
+              "RelativeDocumentMoniker": "EmployeeManagement.Data\\Class1.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Neosoft_Rohan Bochkari_18-11-2025\\EmployeeManagement\\EmployeeManagement.Data\\Class1.cs",
+              "RelativeToolTip": "EmployeeManagement.Data\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T07:01:50.063Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Neosoft_Rohan Bochkari_18-11-2025\\EmployeeManagement\\EmployeeManagement.Core\\Class1.cs",
+              "RelativeDocumentMoniker": "EmployeeManagement.Core\\Class1.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Neosoft_Rohan Bochkari_18-11-2025\\EmployeeManagement\\EmployeeManagement.Core\\Class1.cs",
+              "RelativeToolTip": "EmployeeManagement.Core\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T06:55:20.565Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

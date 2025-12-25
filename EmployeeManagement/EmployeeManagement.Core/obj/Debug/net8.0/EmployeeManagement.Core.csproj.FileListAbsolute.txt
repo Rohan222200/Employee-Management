@@ -1,0 +1,14 @@
+D:\Rohan folder\EmployeeManagement\EmployeeManagement\EmployeeManagement.Core\bin\Debug\net8.0\EmployeeManagement.Core.deps.json
+D:\Rohan folder\EmployeeManagement\EmployeeManagement\EmployeeManagement.Core\bin\Debug\net8.0\EmployeeManagement.Core.runtimeconfig.json
+D:\Rohan folder\EmployeeManagement\EmployeeManagement\EmployeeManagement.Core\bin\Debug\net8.0\EmployeeManagement.Core.dll
+D:\Rohan folder\EmployeeManagement\EmployeeManagement\EmployeeManagement.Core\bin\Debug\net8.0\EmployeeManagement.Core.pdb
+D:\Rohan folder\EmployeeManagement\EmployeeManagement\EmployeeManagement.Core\obj\Debug\net8.0\EmployeeManagement.Core.csproj.AssemblyReference.cache
+D:\Rohan folder\EmployeeManagement\EmployeeManagement\EmployeeManagement.Core\obj\Debug\net8.0\EmployeeManagement.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\Rohan folder\EmployeeManagement\EmployeeManagement\EmployeeManagement.Core\obj\Debug\net8.0\EmployeeManagement.Core.AssemblyInfoInputs.cache
+D:\Rohan folder\EmployeeManagement\EmployeeManagement\EmployeeManagement.Core\obj\Debug\net8.0\EmployeeManagement.Core.AssemblyInfo.cs
+D:\Rohan folder\EmployeeManagement\EmployeeManagement\EmployeeManagement.Core\obj\Debug\net8.0\EmployeeManagement.Core.csproj.CoreCompileInputs.cache
+D:\Rohan folder\EmployeeManagement\EmployeeManagement\EmployeeManagement.Core\obj\Debug\net8.0\EmployeeManagement.Core.dll
+D:\Rohan folder\EmployeeManagement\EmployeeManagement\EmployeeManagement.Core\obj\Debug\net8.0\refint\EmployeeManagement.Core.dll
+D:\Rohan folder\EmployeeManagement\EmployeeManagement\EmployeeManagement.Core\obj\Debug\net8.0\EmployeeManagement.Core.pdb
+D:\Rohan folder\EmployeeManagement\EmployeeManagement\EmployeeManagement.Core\obj\Debug\net8.0\EmployeeManagement.Core.genruntimeconfig.cache
+D:\Rohan folder\EmployeeManagement\EmployeeManagement\EmployeeManagement.Core\obj\Debug\net8.0\ref\EmployeeManagement.Core.dll
